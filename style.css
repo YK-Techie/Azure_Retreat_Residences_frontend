@@ -1,0 +1,457 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header{
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+        animation: fadeInDown 1s;
+}
+
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo h1{
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+.logo tagline{
+   font-size: 0.9rem;
+   opacity: 0.8;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+.nav-links a:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)), url('image/hotel.jpg')  center/cover; 
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    animation: fadeIn 1.2s;
+}
+.hero-content h2{
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    animation: fadeInUp 1.2s;
+}
+.hero-content p{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 890px;
+    animation: fadeInUp 1.5s;
+}
+.hero-button {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    animation: fadeInUp 1.8s;
+}
+.btn{
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    display: inline-block;
+    margin: 0.5rem 0;
+}
+.btn-primary{
+    background-color: #e67e22;
+    color: white;
+    border: none;
+}
+.btn-primary:hover{
+    background-color: #d35400;
+    transform: translateY(-3px);
+}
+.btn-secondary{
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+.btn-secondary:hover{
+    background-color: white;
+    color: #2c3e50;
+    transform: translateY(-3px);
+}
+
+.menu{
+    padding: 5rem 0;
+    background-color: #f8f9fa;
+    animation: fadeInUp 1.2s;
+
+}
+.section-title{
+    font-size: 2.5rem;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1.2s;
+
+}
+
+.section-subtitle{
+    text-align: center;
+    color: #666;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+.menu-category{
+    margin-bottom: 3rem;
+    animation: fadeInUp 1.4s;
+}
+.menu-category h3{
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #e67e22;
+    padding-bottom: 0.5rem;
+}
+.menu-items{
+    display: grid;
+    gap: 1.5rem;
+}
+.menu-item{
+    background-color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    transition: transform 0.3s ease;
+    animation: fadeInUp 1.6s;
+}
+.menu-item:hover{
+    transform: translateY(-5px);
+}  
+.menu-item-info h4{
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+.menu-item-info p{
+    color: #666;
+    line-height: 1.4;
+}        
+.price{
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #e67e22;
+    margin-left: 1rem;
+}
+.about{
+    padding: 5rem 0;
+    background-color: white;
+    animation: fadeInUp 1.2s;
+}
+.about-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    animation: fadeInUp 1.4s;
+
+}
+.about-text h3{
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+.about-text p{
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+.about-image img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 2s;
+}
+.contact{
+    padding: 5rem 0;
+    background-color: #f8f9fa;
+    animation: fadeInUp 1.2s;
+}
+.contact-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    animation: fadeInUp 1.4s;
+}
+.contact-info h3, .contact-form h3{
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    animation: fadeInUp 1.6s;
+}
+.contact-item{
+    margin-bottom: 1rem;
+}
+.contact-item strong{
+    display: block;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+.form-group{
+    margin-bottom: 1.5rem;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+.form-group input, .form-group textarea, .form-group select{
+    width: 100%;
+    padding: 0.75rem;
+    border: 3px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus{
+    border-color: #e67e22;
+    outline: none;
+}   
+:root{
+    --primary-color: #e74c3c;
+    --secondary-color: #2c3e50;
+    --accent-color: #3498db;
+    --light-bg: #f8f9fa;
+    --dark-text: #333;
+    --light-text:#666;
+    --border-radius: 8px;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+.btn-primary{
+    background-color: var(--primary-color);
+    color: white;
+    transition: var(--transition);
+}
+.section-title{
+    color: var(--secondary-color);
+}
+.menu-item{
+    box-shadow: var(--shadow);
+    border-radius: var(--border-radius);
+}
+
+@media (max-width: 768px){
+    .about-content, .contact-content{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .nav{
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .nav-links{
+        gap: 1rem;
+    }
+    .hero-content h2{
+        font-size: 2.5rem;
+    }
+    .hero-content p{
+        font-size: 1rem;
+    }
+    .hero-button{
+        flex-direction: column;
+        align-items: center;
+        margin-top: 1rem;
+    }
+    .btn{
+        width: 50%;
+        text-align: center;
+    }
+}
+@media (max-width: 480px){
+    .hero-content h2{
+        font-size: 2rem;
+    }
+    .container{
+        padding: 0 15px;
+    }
+    .nav-links{
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .hero-content p{
+        font-size: 0.9rem;
+    }
+}
+
+.footer{
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    animation: fadeInUp 2s;
+}
+.footer p{
+    margin: 0;
+    font-size: 1rem;
+}
+.footer a{
+    color: var(--accent-color);
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Ripple effect for buttons */
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.6);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+  width: 100px;
+  height: 100px;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  z-index: 2;
+}
+@keyframes ripple {
+  to {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+
+/* Nav active state */
+.nav-links a.active {
+    background-color: #e67e22;
+    color: white;
+}
+
+/* Reveal on scroll animation */
+.menu-item {
+    opacity: 0;
+    transform: translateY(40px);
+}
+.menu-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s, transform 0.6s;
+}
+.about-content {
+    opacity: 0;
+    transform: translateY(40px);
+}
+.about-content.visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s, transform 0.6s;
+}
+.contact-content {
+    opacity: 0;
+    transform: translateY(40px);
+}
+.contact-content.visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s, transform 0.6s;
+}
